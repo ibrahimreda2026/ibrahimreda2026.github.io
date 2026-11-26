@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إبراهيم رضا | مصمم جرافيك</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2ea;--ink:#1d2a3a;--navy:#22344b;--clay:#b8643f;--sage:#8aa08a;--card:#fffdf8;--line:#e3dccd}
+*{box-sizing:border-box;margin:0}
+body{font-family:Cairo,"Noto Sans Arabic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+nav b{font-weight:800;font-size:20px}
+nav a{color:var(--navy);text-decoration:none;margin-inline-start:22px;font-weight:600;font-size:15px}
+.hero{padding:56px 0 70px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:46px;line-height:1.35;font-weight:800;color:var(--navy)}
+.hero h1 span{color:var(--clay)}
+.hero p{margin:18px 0 28px;font-size:18px;color:#4a586a;max-width:480px}
+.btn{display:inline-block;background:var(--navy);color:#fff;padding:12px 28px;border-radius:999px;text-decoration:none;font-weight:600}
+.btn.alt{background:transparent;color:var(--navy);border:1.5px solid var(--navy);margin-inline-start:10px}
+.stack{position:relative;height:300px}
+.stack div{position:absolute;border-radius:14px;box-shadow:0 12px 30px #22344b22}
+.s1{width:190px;height:250px;background:var(--navy);right:10px;top:20px;transform:rotate(4deg)}
+.s2{width:190px;height:250px;background:var(--clay);right:120px;top:0;transform:rotate(-5deg)}
+.s3{width:190px;height:250px;background:var(--sage);right:60px;top:50px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:26px}
+h2{font-size:30px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.sub{color:#6b7787;margin-bottom:28px}
+section{padding:46px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.svc i{display:block;width:38px;height:38px;border-radius:10px;background:var(--clay);margin-bottom:12px;opacity:.9}
+.svc:nth-child(2) i{background:var(--navy)}.svc:nth-child(3) i{background:var(--sage)}.svc:nth-child(4) i{background:#d5a45a}
+.svc h3{font-size:18px}.svc p{font-size:14px;color:#5b6878}
+.svc em{font-style:normal;color:var(--clay);font-weight:800;font-size:14px}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.work .cap{padding:12px 16px;font-size:14px;font-weight:600;display:flex;justify-content:space-between}
+.work .cap small{color:#8a93a0;font-weight:400}
+.art{height:300px;display:flex;align-items:center;justify-content:center;padding:16px;position:relative}
+.art .p{width:100%;height:100%;position:relative;overflow:hidden}
+.inv{background:#e9dcc8}
+.inv .p{background:#fffaf0;border-radius:6px;text-align:center;padding:26px 14px;box-shadow:0 6px 16px #0002;font-size:12px;color:#5a4636}
+.inv .p:before{content:"";position:absolute;inset:8px;border:1px solid #c79a6b;border-radius:3px}
+.inv .orn{display:flex;align-items:center;justify-content:center;gap:6px;margin:8px 0}
+.inv .orn:before,.inv .orn:after{content:"";width:34px;border-top:1px solid #c79a6b}
+.inv .orn i{width:8px;height:8px;background:#c79a6b;transform:rotate(45deg)}
+.inv h4{font-size:30px;font-weight:800;color:#9a5b3a;line-height:1.3}
+.inv .n{font-size:20px;font-weight:800;color:#22344b;margin:6px 0}
+.inv .n span{color:#c79a6b}
+.menu{background:#2b3a34}
+.menu .p{background:#fbf3e1;border-radius:4px;padding:12px 16px;font-size:11px;color:#33281c;box-shadow:0 6px 16px #0004}
+.menu .top{text-align:center;border-bottom:2px solid #b8643f;padding-bottom:8px;margin-bottom:6px}
+.menu h4{font-size:22px;font-weight:800;color:#2b3a34;line-height:1.3}
+.menu .top small{color:#b8643f;font-weight:600}
+.menu .sec{font-weight:800;color:#b8643f;font-size:11px;margin:6px 0 2px}
+.menu .r{display:flex;align-items:baseline;gap:6px;padding:1px 0}
+.menu .r b{font-weight:600}.menu .r u{flex:1;border-bottom:1px dotted #8a7a60;text-decoration:none;height:1px}
+.menu .r span{font-weight:800}
+.cv{background:#dfe5ec}
+.cv .p{background:#fff;width:82%;border-radius:3px;display:grid;grid-template-columns:34% 66%;box-shadow:0 6px 16px #0003;font-size:9px}
+.cv .side{background:#22344b;color:#e8edf3;padding:12px 4px;text-align:center;font-size:8px;overflow:hidden}
+.cv .av{width:44px;height:44px;border-radius:50%;background:#8aa08a;margin:0 auto 8px;border:2px solid #fff}
+.cv .side b{display:block;font-size:10px;margin:8px 0 2px;color:#e2b46a}
+.cv .main{padding:12px 10px}
+.cv .main h5{font-size:14px;font-weight:800;color:#22344b;line-height:1.3}
+.cv .main em{font-style:normal;color:#b8643f;font-size:9px;font-weight:600}
+.cv .main h6{font-size:10px;color:#22344b;border-bottom:1px solid #d7dde4;margin:9px 0 4px;font-weight:800}
+.cv .l{height:5px;background:#e3e7ec;border-radius:3px;margin:4px 0}
+.lh{background:#e8e2d5}
+.lh .p{background:#fff;width:82%;border-radius:3px;padding:14px;font-size:10px;box-shadow:0 6px 16px #0003;color:#4a586a}
+.lh .t{display:flex;align-items:center;gap:8px;border-bottom:3px solid #b8643f;padding-bottom:8px}
+.lh .lg{width:30px;height:30px;border-radius:7px;background:#22344b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.lh .t b{font-size:14px;color:#22344b;display:block;line-height:1.2}
+.lh .t small{font-size:9px;color:#8a93a0}
+.lh .body{margin-top:18px}.lh .body div{height:5px;background:#eef0f3;border-radius:3px;margin:7px 0}
+.lh .ft{position:absolute;bottom:0;right:0;left:0;background:#22344b;color:#cfd8e3;font-size:8.5px;padding:7px 12px;display:flex;justify-content:space-between}
+.lh .stamp{position:absolute;bottom:34px;left:16px;width:52px;height:52px;border:2px solid #3b5e8c;border-radius:50%;color:#3b5e8c;font-size:8px;font-weight:800;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-12deg);opacity:.8;line-height:1.2}
+.ban{background:#f1d9c9}
+.ban .p{background:#b8643f;border-radius:6px;color:#fff;text-align:center;padding:22px 14px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 6px 16px #0003}
+.ban .p:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:#ffffff1c;left:-50px;top:-60px}
+.ban .p:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:#22344b55;right:-40px;bottom:-50px}
+.ban small{position:relative;font-size:12px;letter-spacing:.5px;opacity:.9}
+.ban h4{position:relative;font-size:34px;font-weight:800;line-height:1.25;margin:4px 0}
+.ban .pct{position:relative;display:inline-block;align-self:center;background:#fff;color:#b8643f;font-weight:800;font-size:26px;padding:2px 22px;border-radius:999px;margin:6px 0 10px}
+.ban .sm{position:relative;font-size:12px}
+.cad{background:#cfdcd3}
+.cad .p{background:#fbfdfb;border:1.5px solid #22344b;padding:10px}
+.cad svg{width:100%;height:100%}
+.cad .tb{position:absolute;bottom:0;left:0;right:0;border-top:1.5px solid #22344b;display:flex;font-size:8px;color:#22344b;background:#fbfdfb}
+.cad .tb span{flex:1;padding:3px 6px;border-left:1px solid #22344b}
+.cad .tb span:last-child{border-left:0}
+.note{background:#fff7e8;border:1px dashed #d5a45a;border-radius:12px;padding:12px 16px;font-size:13px;margin-top:20px;color:#7a5b22}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;counter-reset:s}
+.step{padding:18px 22px;border-right:3px solid var(--clay);background:var(--card);border-radius:12px;counter-increment:s}
+.step:before{content:counter(s);font-weight:800;font-size:28px;color:var(--clay);display:block}
+.cta{background:var(--navy);color:#fff;border-radius:24px;padding:46px;text-align:center;margin:30px 0 50px}
+.cta h2{color:#fff}.cta p{opacity:.8;margin:8px 0 22px}
+.cta .btn{background:var(--clay)}
+footer{text-align:center;color:#8a93a0;font-size:13px;padding-bottom:30px}
+@media(max-width:760px){.works{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr}.hero h1{font-size:34px}.stack{display:none}nav a{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>إبراهيم رضا</b><div><a href="#services">الخدمات</a><a href="#work">أعمالي</a><a href="#how">إزاي نشتغل</a><a href="#contact">تواصل</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>تصميمات بسيطة <span>وشكلها محترم</span> لشغلك ومناسباتك</h1>
+<p>أنا إبراهيم، مصمم جرافيك. بعمل دعوات، منيوهات، سير ذاتية، وورق رسمي لمحلك أو شركتك. تسليم سريع وتعديلات لحد ما تبقى راضي.</p>
+<a class="btn" href="#contact">اطلب تصميمك</a><a class="btn alt" href="#work">شوف الأعمال</a>
+</div>
+<div class="stack"><div class="s1"></div><div class="s2"></div><div class="s3">تصميم</div></div>
+</header>
+
+<section id="services">
+<h2>الخدمات</h2><p class="sub">أي خدمة منهم تبدأ من ٥ دولار</p>
+<div class="grid">
+<div class="svc"><i></i><h3>دعوات وبوسترات</h3><p>دعوات خطوبة وفرح ومناسبات وبوسترات إعلان.</p><em>من $5</em></div>
+<div class="svc"><i></i><h3>منيوهات ولافتات</h3><p>منيو مطعم أو كافيه وبانر لمحلك.</p><em>من $5</em></div>
+<div class="svc"><i></i><h3>سير ذاتية</h3><p>سيرة ذاتية عربي أو إنجليزي بتنسيق نضيف.</p><em>من $5</em></div>
+<div class="svc"><i></i><h3>ورق رسمي وأختام</h3><p>ليتر هيد وأختام للشركات والمكاتب.</p><em>من $5</em></div>
+</div>
+</section>
+
+<section id="work">
+<h2>أعمالي</h2><p class="sub">نماذج من الشغل. الأسماء والأرقام في العينات دي وهمية.</p>
+<div class="works">
+<div class="work"><div class="art inv"><div class="p"><div>بكل سرور ندعوكم لحضور</div><h4>حفل خطوبة</h4><div class="orn"><i></i></div><div class="n">أحمد <span>&amp;</span> نور</div><div>الجمعة ١٥ مايو ٢٠٢٦</div><div>الساعة السابعة مساءً</div><div class="orn"><i></i></div><div>قاعة الياسمين، دمياط الجديدة</div></div></div><div class="cap">دعوة خطوبة <small>دعوات</small></div></div>
+<div class="work"><div class="art menu"><div class="p"><div class="top"><h4>مطعم النخيل</h4><small>أكل بيتي على أصوله</small></div><div class="sec">ساندويتشات</div><div class="r"><b>شاورما فراخ</b><u></u><span>٧٠</span></div><div class="r"><b>برجر لحم</b><u></u><span>٩٠</span></div><div class="r"><b>كبدة اسكندراني</b><u></u><span>٦٥</span></div><div class="sec">أطباق</div><div class="r"><b>كريب مشكل</b><u></u><span>٨٥</span></div><div class="r"><b>ملوخية بالفراخ</b><u></u><span>٩٥</span></div></div></div><div class="cap">منيو مطعم <small>منيوهات</small></div></div>
+<div class="work"><div class="art cv"><div class="p"><div class="side"><div class="av"></div><b>تواصل</b>٠١٠٠١٢٣٤٥٦٧<br>mo@mail.com<b>مهارات</b>إدارة العمليات<br>أوتوكاد<br>إكسل</div><div class="main"><h5>محمد سمير</h5><em>مهندس عمليات</em><h6>الخبرة</h6><div class="l"></div><div class="l" style="width:75%"></div><div class="l"></div><h6>التعليم</h6><div class="l" style="width:85%"></div><div class="l" style="width:60%"></div><h6>اللغات</h6><div class="l" style="width:50%"></div></div></div></div><div class="cap">سيرة ذاتية <small>CV</small></div></div>
+<div class="work"><div class="art lh"><div class="p"><div class="t"><div class="lg">م</div><div><b>شركة المدار للتجارة</b><small>توريدات ومقاولات عامة</small></div></div><div class="body"><div style="width:40%"></div><div></div><div></div><div style="width:80%"></div><div></div></div><div class="stamp">شركة المدار<br>للتجارة<br>دمياط</div><div class="ft"><span>٠٥٧٣٤٥٦٧٨٩</span><span>info@example.com</span></div></div></div><div class="cap">ورق رسمي وختم <small>ليتر هيد</small></div></div>
+<div class="work"><div class="art ban"><div class="p"><small>عروض الموسم</small><h4>تخفيضات الشتاء</h4><div class="pct">٣٠٪ خصم</div><div class="sm">على كل المنتجات حتى آخر الشهر</div></div></div><div class="cap">بانر محل <small>إعلانات</small></div></div>
+<div class="work"><div class="art cad"><div class="p"><svg viewBox="0 0 220 190" fill="none" stroke="#22344b"><rect x="14" y="10" width="190" height="150" stroke-width="3"/><path d="M104 10v60M14 70h60M104 70h100M104 110v50M14 118h90" stroke-width="2.5"/><path d="M74 70h30" stroke="#fbfdfb" stroke-width="5"/><path d="M104 82v22" stroke="#fbfdfb" stroke-width="5"/><path d="M74 70a30 30 0 0 1 30 -0" stroke-width="1"/><path d="M14 176h190M14 172v8M204 172v8" stroke="#b8643f" stroke-width="1"/><text x="109" y="187" font-size="9" fill="#b8643f" stroke="none" text-anchor="middle">9.50 m</text><path d="M30 24h60v36H30z" stroke-width="1" stroke-dasharray="3 2"/><text x="60" y="46" font-size="9" fill="#22344b" stroke="none" text-anchor="middle">Living</text><text x="150" y="44" font-size="9" fill="#22344b" stroke="none" text-anchor="middle">Bed 1</text><text x="150" y="140" font-size="9" fill="#22344b" stroke="none" text-anchor="middle">Bed 2</text><text x="55" y="142" font-size="9" fill="#22344b" stroke="none" text-anchor="middle">Kitchen</text></svg><div class="tb"><span>مسقط أفقي</span><span>مقياس 1:100</span></div></div></div><div class="cap">مسقط أفقي <small>أوتوكاد</small></div></div>
+</div>
+<div class="note">ملحوظة للمعاينة: دي أشكال تجريبية بمكان الشغل الحقيقي. هتتبدل بصور تصميماتك لما تبعتها.</div>
+</section>
+
+<section id="how">
+<h2>إزاي نشتغل</h2><p class="sub">أربع خطوات وخلاص</p>
+<div class="steps">
+<div class="step"><b>قولي عايز إيه</b><br>الفكرة والبيانات والألوان.</div>
+<div class="step"><b>أبعتلك أول تصميم</b><br>غالبا في نفس اليوم.</div>
+<div class="step"><b>تعديلات</b><br>نظبطه لحد ما يعجبك.</div>
+<div class="step"><b>تستلم الملفات</b><br>جاهزة للطباعة أو النشر.</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="cta"><h2>جاهز نبدأ؟</h2><p>ابعتلي على واتساب وقولي عايز إيه.</p><a class="btn" href="https://wa.me/201143320411">كلمني على واتساب</a></div>
+</section>
+<footer>© إبراهيم رضا</footer>
+</div>
+</body>
+</html>
